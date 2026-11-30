@@ -415,54 +415,155 @@ APPS = {
             ],
         },
     },
+    "nightclip": {
+        "langs": [("en", "English"), ("ja", "日本語"), ("ko", "한국어"), ("zh", "简体中文")],
+        "name": {"en": "Nightclip", "ja": "ぐーすか", "ko": "나이트클립", "zh": "呼噜呼噜"},
+        "updated": {"en": "Last updated: 30 November 2026", "ja": "最終更新日：2026年11月30日", "ko": "최종 업데이트: 2026년 11월 30일", "zh": "最后更新：2026年11月30日"},
+        "desc": {
+            "en": "Start recording, set your iPhone on the nightstand and go to sleep. Nightclip saves only the clips it detects as snoring or sleep talking, so in the morning you can see the summary and timeline and play them back. Your first night is free; recording from the second night on needs Nightclip Premium, a one-time purchase. No subscription.",
+            "ja": "録音を始めてiPhoneを枕元に置き、そのまま寝るだけ。いびきや寝言として検出した部分だけを保存し、朝はまとめやタイムラインで結果を確認し、録音を聞けます。最初のひと晩は無料です。2晩目からの録音には、買い切りの「ぐーすか プレミアム」が必要です。サブスクリプションではありません。",
+            "ko": "녹음을 시작하고 iPhone을 머리맡에 둔 채 자면 돼요. 코골이나 잠꼬대로 감지된 부분만 저장하고, 아침에 요약과 타임라인으로 확인하며 다시 들을 수 있어요. 첫날 밤은 무료이고, 둘째 날 밤부터 녹음하려면 한 번 구매하는 '나이트클립 프리미엄'이 필요해요. 구독이 아니에요.",
+            "zh": "开始录音后把 iPhone 放在枕边睡觉即可。App 只保存检测为打鼾或梦话的片段，早上可以查看小结和时间轴并回放。第一晚免费，从第二晚起录音需要一次性买断的“呼噜呼噜 高级版”，不是订阅。",
+        },
+        "summary": {
+            "en": "{app} does not collect, store on any server or share any personal data. There are no accounts, no app servers, no usage analytics, no ads and no third-party SDKs. Sound is analyzed on your iPhone, and only the detected clips are saved on your iPhone.",
+            "ja": "{app}は個人データを収集せず、サーバーに保存したり第三者と共有したりすることもありません。アカウント登録は不要です。アプリ独自のサーバーは設けておらず、利用状況の計測ツール、広告、第三者のSDKも使っていません。音はiPhone上で分析し、検出した部分の録音だけをiPhoneの中に保存します。",
+            "ko": "{app}은 개인 데이터를 수집하지 않으며, 서버에 저장하거나 제3자와 공유하지도 않아요. 계정이 필요 없고, 앱 전용 서버도 없으며, 이용 통계 도구·광고·제3자 SDK도 사용하지 않아요. 소리는 iPhone에서 분석하고, 감지된 부분의 녹음만 iPhone 안에 저장해요.",
+            "zh": "{app} 不收集个人数据，也不会把数据存到服务器或分享给第三方。不需要账号，没有 App 自己的服务器，也不使用使用情况统计、广告或任何第三方 SDK。声音只在 iPhone 上分析，只有检测到的片段会保存在 iPhone 里。",
+        },
+        "uses": {
+            "en": [
+                "<b>Microphone</b>: while you record, sound is analyzed on your iPhone with Apple's built-in sound classification to find snoring and sleep talking. Only the detected parts are saved, up to 30 seconds each, with a few seconds before and after. The whole night is never kept, and the app never sends recordings or results to us or anyone else.",
+                "<b>Sharing</b>: the app never sends recordings on its own. You can share a clip yourself, for example in Messages.",
+                "<b>Live Activity and widgets</b>: the Live Activity shows the elapsed recording time and the time detected as snoring on your Lock Screen; the widget shows a summary of your results on your Home Screen. This data is passed between the app and its widget on your iPhone only.",
+                "<b>Recording while locked</b>: recording continues when you lock your iPhone. Music playing in other apps may be picked up in recordings.",
+            ],
+            "ja": [
+                "<b>マイク</b>：録音中の音は、iPhoneに備わっている音の分類機能を使ってiPhone上で分析し、いびきや寝言を見つけます。保存するのは検出した部分だけ（前後の数秒を含め、1件あたり最長30秒）で、ひと晩ぶんの録音をまるごと残すことはありません。アプリが録音や分析結果を私たちや第三者に送信することはありません。",
+                "<b>録音を送る</b>：アプリが録音を自動で送信することはありません。ご自身で送る操作をしたときだけ、メッセージなどで録音を共有できます。",
+                "<b>ライブアクティビティとウィジェット</b>：ライブアクティビティでは、ロック画面に録音の経過時間や、いびきとして検出した時間を表示します。ウィジェットでは、ホーム画面に録音結果の概要を表示します。表示用のデータは、iPhoneの中でアプリとウィジェットの間で受け渡すだけです。",
+                "<b>ロック中の録音</b>：iPhoneをロックしても録音は続きます。ほかのアプリで流している音楽が、録音に入ることがあります。",
+            ],
+            "ko": [
+                "<b>마이크</b>: 녹음하는 동안 소리는 Apple이 제공하는 iPhone 내장 소리 분류 기능으로 iPhone에서 분석해 코골이와 잠꼬대를 찾아요. 감지된 부분만 앞뒤 몇 초를 포함해 1건당 최대 30초씩 저장하며, 밤새 녹음을 통째로 남기지 않아요. 앱이 녹음이나 분석 결과를 저희나 제3자에게 전송하는 일은 없어요.",
+                "<b>녹음 보내기</b>: 앱이 녹음을 자동으로 보내는 일은 없어요. 직접 보내기를 선택하면 메시지 등으로 녹음을 공유할 수 있어요.",
+                "<b>실시간 현황과 위젯</b>: 실시간 현황은 잠금 화면에 녹음 경과 시간과 코골이로 감지된 시간을, 위젯은 홈 화면에 결과 요약을 보여 줘요. 이 데이터는 iPhone 안에서 앱과 위젯 사이에서만 주고받아요.",
+                "<b>잠금 중 녹음</b>: iPhone을 잠가도 녹음은 계속돼요. 다른 앱에서 튼 음악이 녹음에 들어갈 수 있어요.",
+            ],
+            "zh": [
+                "<b>麦克风</b>：录音时，声音在 iPhone 上用 Apple 内置的声音分类功能分析，找出打鼾和梦话。只保存检测到的部分（含前后几秒，每段最长 30 秒），不会保留整晚的录音，App 也不会把录音或分析结果发送给我们或任何第三方。",
+                "<b>发送录音</b>：App 不会自动发送录音。只有在你自己选择发送时，才会通过“信息”等方式分享录音。",
+                "<b>实时活动和小组件</b>：实时活动在锁定屏幕上显示已录时长和检测到的打鼾时长，小组件在主屏幕上显示结果摘要。这些数据只在 iPhone 内部于 App 和小组件之间传递。",
+                "<b>锁屏时录音</b>：锁定 iPhone 后录音会继续。其他 App 正在播放的音乐可能会被录进去。",
+            ],
+        },
+        "purchase": {
+            "en": "Your first night of recording is free. Nightclip Premium is a one-time purchase, not a subscription, processed by Apple through the App Store. We never receive your payment details or Apple Account information.",
+            "ja": "最初のひと晩の録音は無料です。「ぐーすか プレミアム」は買い切りで、サブスクリプションではありません。お支払いはApp Storeで行われ、Appleが決済を取り扱います。アプリの提供元が、お支払い情報やApple Accountのアカウント情報を受け取ることはありません。",
+            "ko": "첫날 밤 녹음은 무료예요. '나이트클립 프리미엄'은 한 번 구매로, 구독이 아니에요. 결제는 App Store를 통해 Apple이 처리하며, 저희는 결제 정보나 Apple 계정 정보를 받지 않아요.",
+            "zh": "第一晚的录音免费。“呼噜呼噜 高级版”为一次性买断，不是订阅，由 Apple 通过 App Store 处理付款。我们不会收到你的付款信息或 Apple 账户信息。",
+        },
+        "delete": {
+            "en": "Recordings and nightly records are stored only on your iPhone. You can delete recordings one at a time or a whole night at once; to delete all nights and recordings, use the app's Settings. Deleting the app removes its data from your iPhone. Like other app data, they may be included in your own iCloud or computer backups of your iPhone.",
+            "ja": "録音と夜ごとの記録はiPhoneの中だけに保存されます。録音は1件ずつ、またはひと晩の記録ごとに削除できます。すべての記録と録音を削除するには、アプリの「設定」を開いてください。アプリを削除すると、iPhone上のアプリ内データが削除されます。ほかのアプリのデータと同じく、ご自身のiPhoneのバックアップ（iCloudやパソコン）に含まれる場合があります。",
+            "ko": "녹음과 밤마다의 기록은 iPhone 안에만 저장돼요. 녹음은 1건씩 또는 하룻밤 기록 단위로 삭제할 수 있고, 모든 기록과 녹음은 앱의 설정에서 삭제할 수 있어요. 앱을 삭제하면 iPhone에 있는 앱 데이터가 지워져요. 다른 앱 데이터와 마찬가지로 iPhone의 백업(iCloud나 컴퓨터)에 포함될 수 있어요.",
+            "zh": "录音和每晚的记录只保存在你的 iPhone 上。可以逐段删除录音或删除整晚记录；要删除所有记录和录音，请打开 App 的“设置”。删除 App 会清除 iPhone 上的 App 数据。和其他 App 的数据一样，它们可能包含在你自己的 iPhone 备份（iCloud 或电脑）中。",
+        },
+        "kids": {
+            "en": "Because the app collects no personal data, it collects none from children either.",
+            "ja": "本アプリは個人データを収集しないため、お子さまの個人データも収集しません。",
+            "ko": "이 앱은 개인 데이터를 수집하지 않으므로 어린이의 개인 데이터도 수집하지 않아요.",
+            "zh": "本 App 不收集任何个人数据，因此也不会收集儿童的个人数据。",
+        },
+        "safety_h": {"en": "Please note", "ja": "ご注意", "ko": "참고해 주세요", "zh": "注意事项"},
+        "safety": {
+            "en": "Nightclip is not a medical device. Use it as a personal log. If you have concerns about your sleep or health, talk to a doctor. The time shown as snoring is an estimate based on sound classification. If someone else's snoring or voice may be recorded, get their consent before you start.",
+            "ja": "本アプリは医療機器ではありません。日々の記録としてお使いください。睡眠や体調について気になることがあれば、医師にご相談ください。「いびき（検出）」の時間は、音の分類による推定です。ほかの人のいびきや声が入る場合は、録音を始める前に本人の同意を得てください。",
+            "ko": "이 앱은 의료기기가 아니에요. 일상 기록용으로 사용해 주세요. 수면이나 건강이 걱정된다면 의사와 상담해 주세요. '코골이(감지)' 시간은 소리 분류에 따른 추정치예요. 다른 사람의 코골이나 목소리가 녹음될 수 있다면, 녹음을 시작하기 전에 동의를 받아 주세요.",
+            "zh": "本 App 不是医疗器械，请作为日常记录使用。如果对睡眠或身体状况有疑虑，请咨询医生。“打鼾（检测）”的时长是根据声音分类得出的估算。如果可能录到别人的鼾声或说话声，请在开始录音前征得对方同意。",
+        },
+        "faq": {
+            "en": [
+                ("I bought Nightclip Premium, but recordings are still locked.", "Open Settings in the app and tap Restore Purchases, using the same Apple Account you bought with."),
+                ("Does recording continue when the screen is locked?", "Yes. Start recording and lock your iPhone. Please don't force-quit the app from the app switcher, because that stops the recording. If a call or alarm interrupts it, the app tries to resume recording automatically afterward."),
+                ("The TV or my partner's voice was saved as sleep talking.", "Sound classification can't tell whose voice it is. Swipe the recording to delete it or move it to “Not Me”; the summary updates."),
+                ("How much battery does it use?", "It depends on your iPhone model and how long you record. If you charge while recording, keep your iPhone on a nightstand, not under a pillow or blanket."),
+                ("Will I lose my recordings if I change iPhone?", "Recordings are stored on your iPhone. If you set up a new iPhone from a backup (iCloud or computer) that includes them, they carry over."),
+            ],
+            "ja": [
+                ("プレミアムを購入したのに、録音がロックされたままです。", "購入時と同じApple Accountをお使いか確認し、アプリの「設定」で「購入を復元」をタップしてください。"),
+                ("画面をロックしても録音は続きますか？", "はい。録音を始めてからiPhoneをロックしてください。アプリの切り替え画面から上にスワイプしてアプリを終了すると、録音も止まります。通話やアラームで中断した場合は、中断後に自動で録音の再開を試みます。"),
+                ("テレビや家族の声が寝言として保存されました。", "音の分類では、だれの声かまでは区別できません。録音を左にスワイプして削除するか、「自分の音ではない」に移してください。まとめの数字も更新されます。"),
+                ("バッテリーはどのくらい減りますか？", "バッテリーの減り方は、機種や録音時間によって異なります。充電しながら使う場合は、iPhoneを枕元の台など、布団や枕で覆われない場所に置いてください。"),
+                ("機種変更すると録音は消えますか？", "録音はiPhoneの中に保存されています。録音を含むバックアップ（iCloudまたはパソコン）から新しいiPhoneを復元すると、録音を引き継げます。"),
+            ],
+            "ko": [
+                ("프리미엄을 구입했는데 녹음이 아직 잠겨 있어요.", "앱의 설정에서 '구입 항목 복원'을 탭해 주세요. 구입할 때와 같은 Apple 계정을 사용해 주세요."),
+                ("화면을 잠가도 녹음이 계속되나요?", "네. 녹음을 시작한 뒤 iPhone을 잠그면 돼요. 앱 전환 화면에서 앱을 위로 밀어 종료하면 녹음도 멈춰요. 전화나 알람으로 중단되면, 끝난 뒤 자동으로 녹음 재개를 시도해요."),
+                ("TV나 가족의 목소리가 잠꼬대로 저장됐어요.", "소리 분류로는 누구의 목소리인지까지 구별할 수 없어요. 녹음을 왼쪽으로 밀어 삭제하거나 '내 소리 아님'으로 옮겨 주세요. 요약 숫자도 함께 바뀌어요."),
+                ("배터리는 얼마나 줄어드나요?", "기기와 녹음 시간에 따라 달라요. 충전하면서 사용할 때는 iPhone을 협탁처럼 이불이나 베개에 덮이지 않는 곳에 두세요."),
+                ("기기를 바꾸면 녹음이 사라지나요?", "녹음은 iPhone 안에 저장돼 있어요. 녹음이 포함된 백업(iCloud나 컴퓨터)으로 새 iPhone을 복원하면 이어서 쓸 수 있어요."),
+            ],
+            "zh": [
+                ("已经购买了高级版，但录音仍然是锁定的。", "在 App 的“设置”里点“恢复购买”，并确保使用的是购买时的同一个 Apple 账户。"),
+                ("锁屏后还会继续录音吗？", "会。开始录音后锁定 iPhone 即可。请不要在 App 切换器里上滑关闭 App，那样录音也会停止。如果被电话或闹钟打断，结束后会自动尝试继续录音。"),
+                ("电视或家人的声音被当作梦话保存了。", "声音分类无法区分是谁的声音。把这段录音向左滑动删除，或移到“不是我”，小结的数字也会随之更新。"),
+                ("耗电多吗？", "耗电量因机型和录音时长而异。如果边充电边使用，请把 iPhone 放在床头柜等不会被被子或枕头盖住的地方。"),
+                ("换手机后录音会丢吗？", "录音保存在 iPhone 本机。用包含录音的备份（iCloud 或电脑）恢复新 iPhone，即可保留录音。"),
+            ],
+        },
+    },
 }
 
 T = {
-    "privacy": {"en": "Privacy Policy", "ja": "プライバシーポリシー", "zh": "隐私政策"},
-    "support": {"en": "Support", "ja": "サポート", "zh": "技术支持"},
-    "summary_h": {"en": "In short", "ja": "概要", "zh": "简要说明"},
+    "privacy": {"en": "Privacy Policy", "ja": "プライバシーポリシー", "zh": "隐私政策", "ko": "개인정보 처리방침"},
+    "support": {"en": "Support", "ja": "サポート", "zh": "技术支持", "ko": "지원"},
+    "summary_h": {"en": "In short", "ja": "概要", "zh": "简要说明", "ko": "요약"},
     "summary": {
         "en": "{app} does not collect, store or share any personal data. There are no accounts, no servers, no analytics, no ads and no tracking. Everything you enter stays on your iPhone.",
         "ja": "{app} は個人データを収集・保存・共有しません。アカウント、サーバー、分析ツール、広告、トラッキングは一切ありません。入力した内容はすべてあなたの iPhone の中にとどまります。",
         "zh": "{app} 不收集、不保存、不分享任何个人数据。没有账号、没有服务器、没有统计分析、没有广告、没有追踪。你输入的内容都只留在你的 iPhone 上。",
     },
-    "uses_h": {"en": "What the app uses on your iPhone", "ja": "端末内で使う機能", "zh": "App 在你的 iPhone 上使用的功能"},
+    "uses_h": {"en": "What the app uses on your iPhone", "ja": "端末内で使う機能", "zh": "App 在你的 iPhone 上使用的功能", "ko": "iPhone에서 사용하는 기능"},
     "uses_note": {
         "en": "Each permission is asked only when you first use the feature, and you can change it any time in Settings.",
         "ja": "各許可はその機能を初めて使うときにだけ求め、「設定」アプリからいつでも変更できます。",
         "zh": "每项权限只在你第一次使用该功能时询问，之后可以随时在“设置”里更改。",
+        "ko": "각 권한은 해당 기능을 처음 사용할 때만 요청하며, 설정 앱에서 언제든지 바꿀 수 있어요.",
     },
-    "purchase_h": {"en": "Purchases", "ja": "購入について", "zh": "购买"},
+    "purchase_h": {"en": "Purchases", "ja": "購入について", "zh": "购买", "ko": "구입"},
     "purchase": {
         "en": "The one-time unlock is processed by Apple through the App Store. We never receive your payment details or Apple Account information.",
         "ja": "買い切りのアンロックは App Store を通じて Apple が処理します。支払い情報や Apple アカウントの情報を私たちが受け取ることはありません。",
         "zh": "一次性解锁由 Apple 通过 App Store 处理。我们不会收到你的付款信息或 Apple 账户信息。",
     },
-    "delete_h": {"en": "Storage and deletion", "ja": "保存と削除", "zh": "存储与删除"},
+    "delete_h": {"en": "Storage and deletion", "ja": "保存と削除", "zh": "存储与删除", "ko": "저장과 삭제"},
     "delete": {
         "en": "Your data is stored only on your iPhone. Deleting the app removes all of it.",
         "ja": "データはあなたの iPhone の中だけに保存されます。アプリを削除するとすべて消去されます。",
         "zh": "你的数据只存在你的 iPhone 上，删除 App 即全部清除。",
     },
-    "kids_h": {"en": "Children", "ja": "お子さまについて", "zh": "儿童"},
+    "kids_h": {"en": "Children", "ja": "お子さまについて", "zh": "儿童", "ko": "어린이"},
     "kids": {
         "en": "Because the app collects no personal data, it collects none from children either.",
         "ja": "本アプリは個人データを収集しないため、お子さまの個人データも収集しません。",
         "zh": "本 App 不收集任何个人数据，因此也不会收集儿童的个人数据。",
     },
-    "changes_h": {"en": "Changes", "ja": "変更について", "zh": "政策变更"},
+    "changes_h": {"en": "Changes", "ja": "変更について", "zh": "政策变更", "ko": "변경 사항"},
     "changes": {
         "en": "If this policy changes, the new version will be posted on this page with a new date.",
         "ja": "このポリシーを変更する場合は、このページに新しい日付とともに掲載します。",
         "zh": "如本政策有变更，会在本页发布新版本并更新日期。",
+        "ko": "이 방침이 바뀌면 새 날짜와 함께 이 페이지에 게시할게요.",
     },
-    "contact_h": {"en": "Contact", "ja": "お問い合わせ", "zh": "联系我们"},
+    "contact_h": {"en": "Contact", "ja": "お問い合わせ", "zh": "联系我们", "ko": "문의"},
     "contact": {
         "en": "Questions or feedback: ",
         "ja": "ご質問・ご意見：",
         "zh": "问题或反馈：",
+        "ko": "질문이나 의견: ",
     },
-    "faq_h": {"en": "Common questions", "ja": "よくある質問", "zh": "常见问题"},
+    "faq_h": {"en": "Common questions", "ja": "よくある質問", "zh": "常见问题", "ko": "자주 묻는 질문"},
     "faq": {
         "en": [("I bought the unlock, but the app is still locked.", "Open Settings in the app and tap Restore Purchases, using the same Apple Account you bought with."),
                ("Will I lose my data if I change iPhone?", "Data is stored on your iPhone. Moving to a new iPhone with an iCloud or computer backup restores it.")],
@@ -471,9 +572,9 @@ T = {
         "zh": [("已经购买了，但 App 还是没有解锁。", "在 App 的“设置”里点“恢复购买”，并确保使用的是购买时的同一个 Apple 账户。"),
                ("换手机后数据会丢吗？", "数据保存在 iPhone 本机。用 iCloud 或电脑备份迁移到新 iPhone 即可保留。")],
     },
-    "email_us": {"en": "Email us", "ja": "メールで問い合わせる", "zh": "发邮件联系"},
-    "reply": {"en": "We usually reply within a few days.", "ja": "通常、数日以内に返信します。", "zh": "我们通常会在几天内回复。"},
-    "apps": {"en": "Apps", "ja": "アプリ", "zh": "App"},
+    "email_us": {"en": "Email us", "ja": "メールで問い合わせる", "zh": "发邮件联系", "ko": "이메일로 문의하기"},
+    "reply": {"en": "We usually reply within a few days.", "ja": "通常、数日以内に返信します。", "zh": "我们通常会在几天内回复。", "ko": "보통 며칠 안에 답장드려요."},
+    "apps": {"en": "Apps", "ja": "アプリ", "zh": "App", "ko": "앱"},
 }
 
 CSS = """
@@ -497,13 +598,14 @@ def page(title, body, lang="en"):
 """
 
 
-def lang_nav():
-    return "<nav>" + "".join(f'<a href="#{c}">{n}</a>' for c, n in LANGS) + "</nav>"
+def lang_nav(langs=LANGS):
+    return "<nav>" + "".join(f'<a href="#{c}">{n}</a>' for c, n in langs) + "</nav>"
 
 
 def privacy(key, app):
-    parts = [lang_nav()]
-    for c, _ in LANGS:
+    langs = app.get("langs", LANGS)
+    parts = [lang_nav(langs)]
+    for c, _ in langs:
         name = app["name"][c]
         updated = app.get("updated", UPDATED)[c]
         summary = app.get("summary", T["summary"])[c].format(app=name)
@@ -528,8 +630,9 @@ def privacy(key, app):
 
 
 def support(key, app):
-    parts = [lang_nav()]
-    for c, _ in LANGS:
+    langs = app.get("langs", LANGS)
+    parts = [lang_nav(langs)]
+    for c, _ in langs:
         faq_items = app.get("faq", T["faq"])[c]
         faq = "".join(f"<h2>{q}</h2><p>{a}</p>" for q, a in faq_items)
         safety_block = ""
