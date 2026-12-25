@@ -593,6 +593,71 @@ APPS = {
             ],
         },
     },
+    "pairpane": {
+        "langs": [("en", "English"), ("ja", "日本語"), ("zh", "简体中文")],
+        "name": {"en": "PairPane", "ja": "ペアペイン", "zh": "双人窗格"},
+        "updated": {"en": "Last updated: 26 December 2026", "ja": "最終更新日：2026年12月26日", "zh": "最后更新：2026年12月26日"},
+        "desc": {
+            "en": "An ad-free shared blackboard and paper journal for couples, spouses, and families. Share handwritten notes, live statuses, plans, and countdowns across iPhone and an install-free browser companion. One membership covers both partners.",
+            "ja": "恋人・夫婦・家族のための広告ゼロの共有ボードです。手書きメモ、いまのひとこと、予定、カウントダウンをiPhoneとインストール不要のブラウザ版で共有できます。1人の加入でふたりとも使えます。",
+            "zh": "专为情侣、夫妻与家人打造的零广告共享生活面板。在温暖和纸与哑光黑板间分享手写便签、实时状态、共享日程与倒数日，并提供免装网页版照顾安卓家人。一人付费，两人共用。",
+        },
+        "summary": {
+            "en": "{app} requires no email or phone signup, shows no ads, and performs no cross-app tracking. Notes and countdowns are saved locally first so drafts are never lost offline. When you pair a room, only your room data (simplified handwritten strokes, short captions, live status, and shared events) syncs through our isolated server (pane.xfapps.uk) so both partners and the optional browser link can view updates. You can unpair and delete room data anytime in Settings.",
+            "ja": "{app}はメールアドレスや電話番号の登録が不要で、広告やトラッキングは一切ありません。手書きメモや予定はまず端末内に安全に保存され、オフラインでも消えません。ルームを作成・参加したときのみ、手書きの線データ・ひとこと・いまの様子・共有予定を専用サーバー（pane.xfapps.uk）で同期し、ペアの相手とブラウザ版で確認できます。設定の「ペアを解除」からいつでもクラウド上のルームデータを削除できます。",
+            "zh": "{app} 无需邮箱或手机号注册，永久零广告，不进行跨应用追踪。手写便签与日程优先保存在本机，断网也不丢草稿。仅在你主动创建或加入双人房间后，精简的手写笔迹、附言、实时状态与共享日程会经由独立隔离的同步服务（pane.xfapps.uk）在两人及免装网页版之间同步。你可随时在「配对 → 解除配对」一键删除云端房间数据。",
+        },
+        "uses": {
+            "en": [
+                "<b>Shared Room Sync (pane.xfapps.uk)</b>: stores your room's handwritten strokes, short captions, live status, shared plans, and shared membership status so both partners stay in sync. Logs contain only status codes and timestamps—never your note text or names.",
+                "<b>Install-Free Browser Link</b>: accessible only via your room's private high-entropy link so an Android partner can view and reply without installing an app.",
+                "<b>On-Device Safety Storage</b>: uses atomic writes with a local backup copy to prevent corruption across app and widget processes.",
+                "<b>Diagnostics Log (Optional)</b>: records timestamps, refresh quota counts, and error codes locally on your device only. Notes and names are never included.",
+            ],
+            "ja": [
+                "<b>共有ルーム同期（pane.xfapps.uk）</b>：手書きの線データ、短いメモ、いまの様子、共有予定、ふたり共有のメンバーシップ状態だけを同期します。サーバーログに本文や名前は一切記録しません。",
+                "<b>ブラウザ版リンク（インストール不要）</b>：ルーム専用の推測されにくいリンクを知っている相手だけが、Androidなどのブラウザから閲覧・返信できます。",
+                "<b>端末内の安全保存</b>：アプリとウィジェット間のデータ破損を防ぐため、バックアップ付きの安全な書き込み方式を採用しています。",
+                "<b>診断ログ（任意）</b>：時刻・更新回数・エラーコードのみ端末内に記録します。メモ本文や名前は一切含まれません。",
+            ],
+            "zh": [
+                "<b>双人房间同步（pane.xfapps.uk）</b>：仅同步精简手写笔迹、短附言、实时状态、共享日程与双人共享会员状态；服务日志仅记状态码与耗时，绝不记录便签正文或昵称。",
+                "<b>免装网页版链接</b>：仅持有高熵随机链接的另一方可在安卓等浏览器中打开查看与回复，无需下载安装。",
+                "<b>本机防损毁存储</b>：使用原子写入与本地备份机制，防止意外强杀或跨进程读取损坏数据。",
+                "<b>隐私安全诊断日志（可选）</b>：仅在本机记录时间戳、刷新配额计数与状态码，绝不含正文与姓名。",
+            ],
+        },
+        "delete": {
+            "en": "Tap Pair > Unpair inside the app to delete the shared room and its synced notes, statuses, and events from pane.xfapps.uk immediately. Deleting the app removes all local data.",
+            "ja": "アプリ内の「ペア」＞「ペアを解除」をタップすると、pane.xfapps.uk上の共有ルームと同期データをすぐ削除できます。アプリを削除すると端末内のデータもすべて消去されます。",
+            "zh": "在 App 内点击「配对 → 解除配对」即可立即删除 pane.xfapps.uk 上的房间与全部云端同步数据；卸载 App 即可清除本机数据。",
+        },
+        "purchase": {
+            "en": "Subscriptions and one-time unlocks are handled by Apple through the App Store. One PairPane Plus purchase unlocks both partners in the same room. Subscriptions auto-renew unless cancelled at least 24 hours before renewal in iPhone Settings > Apple Account > Subscriptions.",
+            "ja": "サブスクリプションおよび買い切りの決済はすべてAppleのApp Storeが処理します。ペアペインPlusはどちらか1人の購入で、同じルームのふたりとも解放されます。自動更新は期間終了の24時間前までにiPhoneの「設定」＞Apple Account＞サブスクリプションから解約できます。",
+            "zh": "订阅与一次买断均由苹果 App Store 处理，同一房间内一人开通双方自动共享会员权益。订阅会在周期结束前 24 小时自动续费，随时可在 iPhone「设置」＞Apple Account＞「订阅」中管理或取消。",
+        },
+        "faq": {
+            "en": [
+                ("Does my partner also need to pay?", "No. One PairPane Plus membership unlocks both partners in the same paired room."),
+                ("My partner uses Android. Can we still use PairPane?", "Yes. Share your room's browser link from Pair > Share Browser Link. They can draw notes, update status, and view countdowns in any browser with no app install."),
+                ("Why do Live Activities stop after 8 hours?", "iOS limits active Live Activities to 8 hours. PairPane keeps the exact same note visible on your Home Screen Widget automatically."),
+                ("How do I restore purchases or cancel?", "Tap Restore Purchases in Pair settings. To manage or cancel a subscription, open iPhone Settings > Apple Account > Subscriptions."),
+            ],
+            "ja": [
+                ("相手も課金する必要がありますか？", "いいえ。同じルーム内でどちらか1人がペアペインPlusに加入すれば、ふたりとも追加料金なしで使えるようになります。"),
+                ("相手がAndroidでも使えますか？", "はい。「ペア」＞「ブラウザ版リンクを共有」で専用リンクを送ると、インストール不要のブラウザから手書きメモの送受信や予定の確認ができます。"),
+                ("ライブアクティビティが8時間で終わるのはなぜですか？", "iOSの仕様で最大8時間までのためです。時間が来たら同じ内容をホーム画面ウィジェットへ引き継いで表示を続けます。"),
+                ("購入の復元や解約はどこからできますか？", "「ペア」画面の「購入を復元」から復元できます。解約はiPhoneの「設定」＞Apple Account＞サブスクリプションからいつでも行えます。"),
+            ],
+            "zh": [
+                ("对方也需要另外花钱开通会员吗？", "不需要。同一个房间内只要有一人开通 PairPane Plus，另一方会自动共享全部会员权益。"),
+                ("一方用苹果、一方用安卓可以一起用吗？", "可以。在「配对」页把免装网页版链接发给对方，安卓手机打开浏览器就能看便签、画回复、切状态和看倒数日，不用安装 App。"),
+                ("为什么实时活动满 8 小时会自动结束？", "这是苹果 iOS 系统的硬性上限。PairPane 会提前提示，并将同一张窗格无缝转交桌面小组件常驻展示。"),
+                ("怎么恢复购买或取消订阅？", "换机后在「配对」页点击「恢复购买」即可。取消订阅请打开 iPhone「设置」＞Apple Account＞「订阅」。"),
+            ],
+        },
+    },
 }
 
 T = {
