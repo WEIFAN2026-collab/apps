@@ -513,6 +513,69 @@ APPS = {
             ],
         },
     },
+    "macdeck": {
+        "langs": [("en", "English"), ("ja", "日本語"), ("zh", "简体中文")],
+        "name": {"en": "RemoAir", "ja": "RemoAir", "zh": "掌幕"},
+        "updated": {"en": "Last updated: 25 December 2026", "ja": "最終更新日：2026年12月25日", "zh": "最后更新：2026年12月25日"},
+        "desc": {
+            "en": "Control your Mac or Windows PC directly from iPhone or iPad with low-latency streaming, portrait virtual display, two-way voice, and fast file transfer. No account, no ads, and no cloud relay required. Free for 1 computer on local Wi-Fi; upgrade to RemoAir Pro via Lifetime one-time purchase or Annual subscription (7-day free trial) for remote anywhere access, unlimited hosts, portrait virtual display, and voice.",
+            "ja": "iPhone・iPadから自分のMacやWindowsパソコンへ直接接続し、低遅延の画面共有・縦画面仮想ディスプレイ・双方向音声・ファイル転送を行えるリモートデスクトップツールです。アカウント登録や広告は一切不要。同一Wi-Fi内の1台接続は無料で使え、外出先からの接続や縦画面仮想ディスプレイ、音声機能は買い切りまたは年額プラン（7日間無料トライアル付き）のRemoAir Proで解放できます。",
+            "zh": "无需注册账号、无广告、免云端中转，用 iPhone / iPad 点对点直连你的 Mac 或 Windows 电脑。支持低延迟高清画面、手机竖屏虚拟屏、双向语音对话与高速文件互传。同一局域网连接 1 台电脑免费不限时；随时外网远控、多台电脑同步、竖屏虚拟屏与语音功能可通过「掌幕 Pro」一次买断或含 7 天试用的年度订阅解锁。",
+        },
+        "summary": {
+            "en": "{app} connects directly between your iPhone/iPad and your own computer over your local network or your own private tunnel. We do not operate relay servers, require accounts, show ads, or collect analytics. Pairing tokens are stored encrypted in your Apple Keychain.",
+            "ja": "{app}は、iPhone・iPadとご自身のパソコンをローカルネットワークまたはご自身で設定したプライベートトンネル経由で直接接続します。当社の中継サーバーは存在せず、アカウント登録・広告・行動追跡も行いません。ペアリング用トークンはAppleのキーチェーンに暗号化して保存されます。",
+            "zh": "{app} 在你的 iPhone / iPad 与你自己的电脑之间建立点对点直连（局域网或你自建的加密隧道）。我们不运营云端中转服务器，不要求注册账号，无广告也不做行为追踪。配对密钥全部加密保存在系统的 Apple 钥匙串中。",
+        },
+        "uses": {
+            "en": [
+                "<b>Local Network</b>: discovers your Mac or Windows companion host on the same Wi-Fi network and establishes direct encrypted or local sessions.",
+                "<b>Camera</b>: scans the pairing QR code displayed on your computer so you do not have to type tokens manually. No photos or video are saved or uploaded.",
+                "<b>Microphone</b>: streams your voice directly to your computer only when you enable the microphone or hold push-to-talk. Never recorded or sent to any third party.",
+                "<b>Photos and Files</b>: lets you pick photos or documents to transfer directly to your own computer when you tap upload.",
+                "<b>iCloud Sync (Optional)</b>: if enabled in Settings, syncs your host list, shortcut profiles, and preferences across your own iPhone and iPad via your private Apple iCloud account. Pairing tokens sync only via Apple Keychain.",
+            ],
+            "ja": [
+                "<b>ローカルネットワーク</b>：同じWi-Fi内にあるご自身のMacやWindowsパソコンを見つけ、直接接続するために使います。",
+                "<b>カメラ</b>：パソコン画面のペアリング用QRコードを読み取るためだけに使います。画像や映像の保存・外部送信は行いません。",
+                "<b>マイク</b>：マイクをオンにしたとき、または押して話す機能を使ったときだけ、ご自身のパソコンへ音声を直接送ります。録音や第三者への送信は行いません。",
+                "<b>写真・ファイル</b>：ユーザーが選択した写真や書類をご自身のパソコンへ直接転送するときだけアクセスします。",
+                "<b>iCloud同期（任意）</b>：設定でオンにした場合、ホスト一覧やショートカット設定をご自身のApple iCloud経由でiPhone・iPad間に同期します。ペアリング用トークンはAppleのキーチェーンのみに暗号化保存されます。",
+            ],
+            "zh": [
+                "<b>本地网络</b>：用于发现同一 Wi-Fi 下的自有 Mac / Windows 电脑并建立直连。",
+                "<b>相机</b>：仅用于扫描电脑端显示的配对二维码，不会保存或上传任何画面。",
+                "<b>麦克风</b>：仅在你主动开启麦克风或按住说话时，将语音直接发往你自己的电脑，绝不录音或发给第三方。",
+                "<b>相册与文件</b>：仅在你主动选择照片或文件上传时，将其直接发送至你自己的电脑。",
+                "<b>iCloud 同步（可选）</b>：开启后通过你自己的 Apple iCloud 在 iPhone 与 iPad 间同步主机列表、快捷键方案与偏好；配对密钥仅经 Apple 钥匙串加密同步。",
+            ],
+        },
+        "purchase": {
+            "en": "Purchases and subscriptions are handled by Apple through the App Store. We never see your payment details. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period in iPhone Settings > Apple Account > Subscriptions.",
+            "ja": "購入およびサブスクリプションの決済はすべてAppleのApp Storeが処理します。クレジットカード等の決済情報が開発者に共有されることはありません。サブスクリプションは期間終了の24時間前までに解約しない限り自動更新されます。解約はiPhoneの「設定」＞Apple Account＞サブスクリプションからいつでも行えます。",
+            "zh": "内购与订阅均由苹果 App Store 处理，我们无法看到你的支付信息。年度订阅在周期结束前 24 小时未取消将自动续期，随时可在 iPhone「设置」＞Apple Account＞「订阅」中取消。",
+        },
+        "faq": {
+            "en": [
+                ("How do I set up my Mac or Windows PC?", "Install the free RemoAir companion app on your Mac or Windows computer, grant Screen Recording and Accessibility permissions when prompted, click Show QR Code, and scan it in the iPhone app to connect in seconds."),
+                ("What is free, and what requires RemoAir Pro?", "Connecting 1 computer on the same local Wi-Fi (touch, trackpad, keyboard, clipboard, and small files) is free forever with no ads or account. RemoAir Pro unlocks remote anywhere access, unlimited hosts & iCloud sync, portrait Retina virtual display, two-way voice & Lock Screen controls, AI app shortcut packs, privacy screen, and large file transfer. Available as a one-time Lifetime buyout or Annual plan with a 7-day free trial."),
+                ("Why did the app use battery in the background?", "Background lock-screen voice keeps audio streaming while your screen is off. It is off by default to save battery—when off, locking your iPhone pauses video and audio immediately. Turn on “Keep Voice Active When Locked” in Settings or Controls only when you want hands-free voice chat while locked."),
+                ("How do I restore my purchase or cancel a subscription?", "Open Settings in the app and tap Restore Purchases using the same Apple Account. To manage or cancel an Annual subscription, open iPhone Settings > Apple Account > Subscriptions."),
+            ],
+            "ja": [
+                ("パソコン側の準備はどうすればいいですか？", "無料のRemoAirパソコン版をMacまたはWindowsにインストールし、案内に沿って画面収録・アクセシビリティ権限を許可してください。画面のQRコードを表示してiPhoneで読み取るだけで数秒で接続できます。"),
+                ("無料版とRemoAir Pro（有料版）の違いは？", "同一Wi-Fi内での1台接続（タッチ操作・キーボード・クリップボード・小容量ファイル転送）は登録不要・広告なしでずっと無料です。RemoAir Proでは外出先からの接続、複数台管理・iCloud同期、縦画面仮想ディスプレイ、双方向音声・ロック画面操作、AIアプリ別ショートカット、プライバシー画面、大容量ファイル転送が使えます。買い切りプランまたは7日間無料トライアル付きの年額プランを選べます（表示価格はすべて税込です）。"),
+                ("バックグラウンドでのバッテリー消費を抑えるには？", "「ロック中も音声通話を継続」をオフにしておくと、画面ロックや別アプリへの切り替え時に映像と音声を自動で停止し、バッテリー消費を抑えます（初期設定は省電力のオフです）。ロックしたまま音声会話したいときだけ設定またはコントロール画面からオンにしてください。"),
+                ("購入の復元やサブスクリプションの解約方法は？", "機種変更時などは、購入時と同じApple Accountでサインインした状態でアプリの「設定」＞「購入を復元」をタップしてください。年額プランの解約はiPhoneの「設定」＞Apple Account＞サブスクリプションからいつでも手続きできます。"),
+            ],
+            "zh": [
+                ("电脑端怎么安装和配对？", "在你的 Mac 或 Windows 电脑上安装免费的「掌幕 / RemoAir」电脑伴侣端，按提示打开录屏与辅助功能权限，点击“显示二维码”，用手机 App 扫一扫即可秒连，全程无需注册账号。"),
+                ("免费版和专业版（Pro）有什么区别？", "同一 Wi-Fi 局域网内连接 1 台电脑（触控、鼠键、剪贴板和小文件传输）永久免费、无广告。升级「掌幕 Pro」（提供一次买断永久使用，或含 7 天免费试用的年度订阅）可解锁随时外网远控、不限电脑台数与 iCloud 同步、手机竖屏高清虚拟屏、双向语音与锁屏语音控制、AI 应用专属快捷栏、防窥黑屏及不限大小文件互传。"),
+                ("如何避免锁屏后后台耗电？", "默认关闭「锁屏与后台保持语音通话」以最大程度省电——锁屏或切到其他 App 时会自动暂停画面与音频连接。只有需要锁屏语音聊 AI 或远程通话时，再到设置或控制中心一键开启即可。"),
+                ("如何恢复购买或取消订阅？", "换机或重装后，使用原 Apple 账户在 App「设置」中点击「恢复购买」即可恢复权益。年度订阅可随时在 iPhone「设置」＞Apple Account＞「订阅」中取消。"),
+            ],
+        },
+    },
 }
 
 T = {
