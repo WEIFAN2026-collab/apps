@@ -516,7 +516,46 @@ APPS = {
     "macdeck": {
         "langs": [("en", "English"), ("ja", "日本語"), ("zh", "简体中文")],
         "name": {"en": "RemoAir", "ja": "RemoAir", "zh": "掌幕"},
-        "updated": {"en": "Last updated: 25 December 2026", "ja": "最終更新日：2026年12月25日", "zh": "最后更新：2026年12月25日"},
+        "updated": {"en": "Last updated: 26 December 2026", "ja": "最終更新日：2026年12月26日", "zh": "最后更新：2026年12月26日"},
+        "download_box": {
+            "en": (
+                "Download Free Desktop Companion App",
+                "Install on your Mac or Windows computer to pair with your iPhone or iPad. Free forever with no account required.",
+                "Download for macOS (Apple Silicon)",
+                "https://apps.xfapps.uk/remoair/updates/RemoAir-mac-arm64.dmg",
+                "Download for Windows (64-bit)",
+                "https://apps.xfapps.uk/remoair/updates/RemoAir-win-x64-Setup.exe",
+                "macOS builds are signed with Developer ID and notarized by Apple. Windows tip: If SmartScreen appears, click More info &gt; Run anyway.",
+            ),
+            "ja": (
+                "無料のパソコン版をダウンロード",
+                "iPhone・iPadと接続するMacまたはWindowsパソコンにインストールして使います。アカウント登録不要でずっと無料です。",
+                "macOS版をダウンロード（Apple Silicon）",
+                "https://apps.xfapps.uk/remoair/updates/RemoAir-mac-arm64.dmg",
+                "Windows版をダウンロード（64-bit）",
+                "https://apps.xfapps.uk/remoair/updates/RemoAir-win-x64-Setup.exe",
+                "※macOS版はAppleのDeveloper IDで署名・公証済みのため、そのまま開けます。WindowsでSmartScreenが表示された場合は「詳細情報」＞「実行」を選んでください。",
+            ),
+            "zh": (
+                "下载免费电脑伴侣端",
+                "安装到你需要被控的 Mac 或 Windows 电脑上，免注册永久免费，扫码即可与手机配对。",
+                "下载 macOS 版（Apple 芯片）",
+                "https://apps.xfapps.uk/remoair/updates/RemoAir-mac-arm64.dmg",
+                "下载 Windows 版（64 位）",
+                "https://apps.xfapps.uk/remoair/updates/RemoAir-win-x64-Setup.exe",
+                "macOS 版已通过 Apple 官方签名与公证，双击即可直接打开。Windows 如出现 SmartScreen 提示，点击“更多信息”＞“仍要运行”。",
+            ),
+        },
+        "site_banner": {
+            "en": ("RemoAir has moved to a new official website for faster downloads and full product details.", "Visit remoair.xfapps.uk", "https://remoair.xfapps.uk/"),
+            "ja": ("RemoAirの公式サイトは新しい短いURLへ移転しました。パソコン版のダウンロードや詳しい機能紹介はこちらをご覧ください。", "remoair.xfapps.uk を開く", "https://remoair.xfapps.uk/"),
+            "zh": ("掌幕 RemoAir 正式官网已迁至更短的新域名，电脑版下载与完整功能介绍请前往新官网。", "打开 remoair.xfapps.uk", "https://remoair.xfapps.uk/"),
+        },
+        "privacy_banner": {
+            "en": 'This policy is also available on our new official site: <a href="https://remoair.xfapps.uk/privacy/">remoair.xfapps.uk/privacy/</a>.',
+            "ja": '最新版のプライバシーポリシーは新しい公式サイトでも公開しています：<a href="https://remoair.xfapps.uk/privacy/">remoair.xfapps.uk/privacy/</a>',
+            "zh": '本隐私政策已同步迁至新官网：<a href="https://remoair.xfapps.uk/privacy/">remoair.xfapps.uk/privacy/</a>',
+        },
         "desc": {
             "en": "Control your Mac or Windows PC directly from iPhone or iPad with low-latency streaming, portrait virtual display, two-way voice, and fast file transfer. No account, no ads, and no tracking. Connect seamlessly on local Wi-Fi or from anywhere via end-to-end encrypted peer-to-peer signaling. Free for 1 computer on local Wi-Fi; upgrade to RemoAir Pro via Lifetime one-time purchase or Annual subscription (7-day free trial; auto-renews unless cancelled anytime in iPhone Settings > Apple Account > Subscriptions).",
             "ja": "iPhone・iPadから自分のMacやWindowsパソコンへ直接接続し、低遅延の画面共有・縦画面仮想ディスプレイ・双方向音声・ファイル転送ができるリモートデスクトップツールです。アカウント登録・広告・トラッキングは一切不要。外出先でも、安全な仕組みでパソコンにすぐ接続できます。同一Wi-Fi内の1台への接続は継続して無料で使えます。外出先からの接続や縦画面仮想ディスプレイ、音声機能は買い切りまたは年額プラン（7日間無料トライアル付き・自動更新、iPhoneの「設定」＞Apple Account＞サブスクリプションからいつでも解約できます）のRemoAir Proで利用できるようになります。",
@@ -586,7 +625,7 @@ APPS = {
             "zh": [
                 ("电脑端怎么安装和配对？", "在你的 Mac 或 Windows 电脑上安装免费的「掌幕 / RemoAir」电脑伴侣端，按提示打开录屏与辅助功能权限，点击“显示配对二维码”，用手机 App 扫一扫即可秒连，全程无需注册账号。"),
                 ("外出跨网远控时，屏幕画面和文件会经过你们的服务器吗？", "不会。默认情况下，手机与你的电脑通过端到端加密的点对点直连通道（DTLS/SCTP）直接传输数据。仅在建立连接瞬间使用零知识加密牵线服务（signal.xfapps.uk）转发端到端加密的握手暗号，运营方无法看到屏幕画面、声音、文件或明文配对密钥。针对极少数严控网络，未来可能提供可选的加密中转兜底（当前已关闭），即便开启也绝不录屏或保存任何数据。"),
-                ("免费版和专业版（Pro）有什么区别？", "同一 Wi-Fi 局域网内连接 1 台电脑（触控、鼠键、剪贴板和小文件传输）永久免费、无广告。升级「掌幕 Pro」（提供一次买断永久使用，或含 7 天免费试用的年度订阅）可解锁随时外网远控、不限电脑台数与 iCloud 同步、手机竖屏高清虚拟屏、双向语音与锁屏语音控制、AI 应用专属快捷栏、防窥黑屏及不限大小文件互传。"),
+                ("免费版和专业版（Pro）有什么区别？", "同一 Wi-Fi 局域网内连接 1 台电脑（触控、鼠键、剪贴板和小文件传输）永久免费、无广告。升级「掌幕 Pro」（提供一次买断永久使用，或含 7 天免费试用的年度订阅）可解锁随时外网远控、不限电脑台数与 iCloud 同步、手机竖屏高清虚拟屏、双向语音与锁屏语音控制、AI 应用专属快捷栏、防窥黑屏及大文件高速互传。"),
                 ("如何避免锁屏后后台耗电？", "默认关闭「锁屏与后台保持语音通话」以最大程度省电——锁屏或切到其他 App 时会自动暂停画面与音频连接。只有需要锁屏语音聊 AI 或远程通话时，再到设置或控制中心一键开启即可。"),
                 ("如何恢复购买或取消订阅？", "换机或重装后，使用原 Apple 账户在 App「设置」中点击「恢复购买」即可恢复权益。年度订阅可随时在 iPhone「设置」＞Apple Account＞「订阅」中取消。"),
                 ("掌幕使用了哪些开源组件？", "点对点加密数据通道基于未改动的 libdatachannel（MPL-2.0）和 OpenSSL（Apache License 2.0）构建。完整许可文本与源代码地址可在 App「设置」＞「开源许可」中查看。"),
@@ -735,10 +774,10 @@ section.lang{border-top:1px solid var(--line);padding-top:24px;margin-top:32px}s
 """
 
 
-def page(title, body, lang="en"):
+def page(title, body, lang="en", extra_css=""):
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(title)}</title><style>{CSS}</style></head>
+<title>{html.escape(title)}</title><style>{CSS}{extra_css}</style></head>
 <body><main>{body}</main></body></html>
 """
 
@@ -758,12 +797,16 @@ def privacy(key, app):
         purchase = app.get("purchase", T["purchase"])[c]
         delete = app.get("delete", T["delete"])[c]
         kids = app.get("kids", T["kids"])[c]
+        banner_block = ""
+        if "privacy_banner" in app:
+            b = app["privacy_banner"][c]
+            banner_block = f'<p class="muted" style="padding:12px 14px;border:1px solid var(--line);border-radius:10px;margin:16px 0">{b}</p>\n'
         safety_block = ""
         if "safety" in app:
             safety_block = f"<h2>{app['safety_h'][c]}</h2><p>{app['safety'][c]}</p>\n"
         parts.append(f"""<section class="lang" id="{c}" lang="{'zh-Hans' if c == 'zh' else c}">
 <h1>{name} — {T['privacy'][c]}</h1><p class="muted">{updated}</p>
-<h2>{T['summary_h'][c]}</h2><p>{summary}</p>
+{banner_block}<h2>{T['summary_h'][c]}</h2><p>{summary}</p>
 <h2>{T['uses_h'][c]}</h2><ul>{uses}</ul><p>{T['uses_note'][c]}</p>
 <h2>{T['purchase_h'][c]}</h2><p>{purchase}</p>
 <h2>{T['delete_h'][c]}</h2><p>{delete}</p>
@@ -780,17 +823,39 @@ def support(key, app):
     for c, _ in langs:
         faq_items = app.get("faq", T["faq"])[c]
         faq = "".join(f"<h2>{q}</h2><p>{a}</p>" for q, a in faq_items)
+        banner_block = ""
+        if "site_banner" in app:
+            b_text, b_cta, b_url = app["site_banner"][c]
+            banner_block = f'<div style="padding:14px 16px;border:1px solid var(--line);border-radius:12px;margin:16px 0"><p style="margin:0 0 10px">{b_text}</p><p style="margin:0"><a class="btn" href="{b_url}">{b_cta}</a></p></div>\n'
+        download_block = ""
+        if "download_box" in app:
+            dh, ddesc, dmac, dmac_url, dwin, dwin_url, dtip = app["download_box"][c]
+            download_block = (
+                f'<div class="download-box">\n<h2>{dh}</h2>\n<p class="muted">{ddesc}</p>\n'
+                f'<div class="btn-row">\n<a class="btn" href="{dmac_url}">{dmac}</a>\n'
+                f'<a class="btn btn-secondary" href="{dwin_url}">{dwin}</a>\n</div>\n'
+                f'<p class="muted">{dtip}</p>\n</div>\n'
+            )
         safety_block = ""
         if "safety" in app:
             safety_block = f"\n<h2>{app['safety_h'][c]}</h2><p>{app['safety'][c]}</p>"
         parts.append(f"""<section class="lang" id="{c}" lang="{'zh-Hans' if c == 'zh' else c}">
 <h1>{app['name'][c]} — {T['support'][c]}</h1><p>{app['desc'][c]}</p>
-<p><a class="btn" href="mailto:{EMAIL}?subject={html.escape(app['name']['en'])}">{T['email_us'][c]}</a></p>
+{banner_block}<p><a class="btn" href="mailto:{EMAIL}?subject={html.escape(app['name']['en'])}">{T['email_us'][c]}</a></p>
 <p class="muted">{EMAIL} · {T['reply'][c]}</p>
-{faq}{safety_block}
+{download_block}{faq}{safety_block}
 <p><a href="privacy/">{T['privacy'][c]}</a></p>
 </section>""")
-    return page(f"{app['name']['en']} — Support", "".join(parts))
+    extra_css = ""
+    if "download_box" in app:
+        extra_css = (
+            ".btn-secondary{background:transparent;color:var(--accent);border:1px solid var(--accent)}\n"
+            ".btn-row{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 8px}\n"
+            ".download-box{border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:20px 0}\n"
+            ".download-box h2{margin:0 0 6px;font-size:16px}\n"
+            ".download-box p{margin:6px 0}\n"
+        )
+    return page(f"{app['name']['en']} — Support", "".join(parts), extra_css=extra_css)
 
 
 def index():
